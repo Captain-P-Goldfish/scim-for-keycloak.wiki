@@ -4,5 +4,5 @@ It grants you interoperable User, Group and Role provisioning by using a defined
 
 See:
 
-https://tools.ietf.org/html/rfc7643
-https://tools.ietf.org/html/rfc7644
+* https://tools.ietf.org/html/rfc7643
+* https://tools.ietf.org/html/rfc7644
