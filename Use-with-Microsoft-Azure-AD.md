@@ -1,4 +1,4 @@
-Thanks to the contribution of *Raffael Grob* I am able to provide a description in how to use scim-for-keycloak with Microsoft Azure AD:
+Thanks to the contribution of *Raffael Grob* who provided a description in how to use scim-for-keycloak with Microsoft Azure AD:
 
 1. Create a client in Keycloak that delivers your Access Token and that has permission to perform SCIM operations
 ![](https://github.com/Captain-P-Goldfish/scim-for-keycloak/blob/master/images/azure-ad/create-scim-client.png)
